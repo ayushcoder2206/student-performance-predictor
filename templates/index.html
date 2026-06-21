@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Performance Predictor</title>
+</head>
+
+<body>
+
+    <h1>Student Performance Predictor</h1>
+
+    <form action="/predict" method="post">
+
+        <label>Reading Score:</label>
+        <input type="number" name="reading" required>
+
+        <br><br>
+
+        <label>Writing Score:</label>
+        <input type="number" name="writing" required>
+
+        <br><br>
+
+        <button type="submit">Predict</button>
+
+    </form>
+
+    <h2>{{ prediction_text }}</h2>
+
+</body>
+</html>
+<style>
+body{
+    font-family: Arial;
+    text-align:center;
+    margin-top:50px;
+}
+
+input{
+    padding:8px;
+    margin:5px;
+}
+
+button{
+    padding:10px 20px;
+}
+</style>
